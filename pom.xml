@@ -15,7 +15,7 @@
     <description>spring-data-jpa-pagination</description>
     <properties>
         <java.version>25</java.version>
-        <rest-assured.version>6.3.0</rest-assured.version>
+        <rest-assured.version>7.0.0</rest-assured.version>
         <start-class>id.my.hendisantika.jpapagination.SpringDataJpaPaginationApplication</start-class>
     </properties>
     <dependencies>
